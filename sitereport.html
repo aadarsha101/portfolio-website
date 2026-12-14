@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site Report - Aadarsha Majhi</title>
+<meta name="description" content="Site report: my experience of learning web development.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="brand" href="index.html">Aadarsha Majhi</a>
+<nav aria-label="Main menu">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="project.html">Projects</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="sitereport.html" aria-current="page">Site Report</a></li>
+</ul>
+</nav>
+</header>
+<main id="main">
+<h1>Site Report</h1>
+<p>This report explains how I built this portfolio for CSY1063 Web Development. It covers what I learned, the design choices I made, how I checked my work and the problems I met on the way. I wrote it as a log, so it includes the ups and downs.</p>
+<p class="todo">Student note: change the stories below so they match your own real experience, then delete this note.</p>
+<section>
+<h2>My learning journey</h2>
+<p>I started with a plain page of headings and paragraphs and added structure step by step. My first lesson was that HTML is about meaning, not looks. Using header, nav, main, section, article, figure and footer made my pages easier to understand than a pile of div tags. My first CSS rules were small, a font and a background colour, and it felt good to see the page change straight away.</p>
+<p>The hardest part was layout. Flexbox made sense once I understood the main axis and the cross axis. CSS Grid with named areas confused me, because my boxes kept landing in the wrong cells until I drew the grid on paper first. Making the site responsive was another low point: floated blog images squeezed the text on a phone until I removed the float inside a media query. The high points were the first time the mobile layout worked, and the day both validators showed no errors.</p>
+</section>
+<section>
+<h2>How the site developed</h2>
+<ol>
+<li>Structure and navigation: the five pages and the shared menu.</li>
+<li>Colours, fonts, header and footer.</li>
+<li>The home page.</li>
+<li>The project grid and its placeholder images.</li>
+<li>The blog and the contact form.</li>
+<li>This report, validation and the video.</li>
+</ol>
+</section>
+<section>
+<h2>Design decisions</h2>
+<p>The headings use a monospace font stack (Consolas, Lucida Console, Courier New) because it suits a web developer and needs no download. The body text uses Segoe UI, Tahoma or Arial, which are easy to read on screen. System fonts load instantly and work offline for the marker.</p>
+<p>I kept to one accent colour so that links, buttons and the current page in the menu all look related. The page background is a pale cool grey and the text is a very dark navy. I checked every text and background pair and all of them are above the 4.5 to 1 contrast minimum of WCAG AA. The content is limited to about 960 pixels wide and the paragraphs to a comfortable line length. The project page uses a CSS Grid with named areas so that it looks different from the flexbox layout on the other pages.</p>
+<table>
+<caption>Colour palette</caption>
+<tr><th>Name</th><th>Hex</th><th>Used for</th></tr>
+<tr><td><span class="swatch" style="background:#14213d"></span>Ink</td><td>#14213d</td><td>Text, header and footer</td></tr>
+<tr><td><span class="swatch" style="background:#f4f6fb"></span>Paper</td><td>#f4f6fb</td><td>Page background</td></tr>
+<tr><td><span class="swatch" style="background:#4338ca"></span>Accent</td><td>#4338ca</td><td>Links, buttons, current page</td></tr>
+<tr><td><span class="swatch" style="background:#312e81"></span>Deep</td><td>#312e81</td><td>Headings and hover</td></tr>
+<tr><td><span class="swatch" style="background:#e0e7ff"></span>Soft</td><td>#e0e7ff</td><td>Table headings</td></tr>
+</table>
+</section>
+<section>
+<h2>CSS concepts used</h2>
+<p>Custom properties for the colours, flexbox for the header, menu and cards, CSS Grid with grid-template-areas for the project page, floats for the blog images, media queries at 800 and 560 pixels, object-fit for the gallery images, box-sizing, and the hover, focus and attribute selectors for the menu and form.</p>
+</section>
+<section>
+<h2>Sites that influenced the design</h2>
+<p>I learned the layout techniques from <a href="https://developer.mozilla.org/">MDN Web Docs</a>. I checked colour contrast with the <a href="https://webaim.org/resources/contrastchecker/">WebAIM contrast checker</a>, and I checked my code with the W3C validators.</p>
+</section>
+<section>
+<h2>Validation</h2>
+<p>I ran every page through the <a href="https://validator.w3.org/">W3C Markup Validation Service</a> and the stylesheet through the <a href="https://jigsaw.w3.org/css-validator/">W3C CSS Validator</a>. The screenshots show the results.</p>
+<p class="todo">Student note: replace the two placeholder images with your own screenshots, keeping the same file names, then delete this note.</p>
+<figure class="shot"><img src="images/html-validation.png" width="1000" height="450" alt="Screenshot of the W3C HTML validation result"><figcaption>HTML validation result.</figcaption></figure>
+<figure class="shot"><img src="images/css-validation.png" width="1000" height="450" alt="Screenshot of the W3C CSS validation result"><figcaption>CSS validation result.</figcaption></figure>
+</section>
+<section>
+<h2>Code sources and AI help</h2>
+<p>I used an AI assistant (Claude) as a helper to draft the first version of the HTML and CSS and to explain them. I read, tested, changed and understood the code, and I can explain every part of it. I did not copy code from other websites. The patterns I followed are listed below.</p>
+<table>
+<tr><th>Where</th><th>What it does</th><th>Source</th></tr>
+<tr><td>style.css, rules .mosaic and .p1 to .p6</td><td>Grid with named areas for the project page</td><td>Mozilla (n.d.)</td></tr>
+<tr><td>contact.html, the form element</td><td>Opens the email program with a mailto action</td><td>Mozilla (n.d.)</td></tr>
+</table>
+<p class="todo">Student note: make this section match what you really did, then delete this note.</p>
+</section>
+<section>
+<h2>What I would improve</h2>
+<p>I would replace the placeholders with real screenshots of my work, use a server-side language for the contact form, and add a small script for a menu button on phones.</p>
+</section>
+<section class="video">
+<h2>Video demonstration</h2>
+<p>Watch on YouTube: <a href="https://www.youtube.com/watch?v=VIDEO_ID">https://www.youtube.com/watch?v=VIDEO_ID</a></p>
+<iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Video demonstration of my portfolio website" allowfullscreen></iframe>
+<p class="todo">Student note: replace VIDEO_ID in both places with your real YouTube video id, then delete this note.</p>
+</section>
+<section>
+<h2>References</h2>
+<ul>
+<li>Mozilla (n.d.) MDN Web Docs. Available at: https://developer.mozilla.org/ (Accessed: 7 December 2026).</li>
+<li>W3C (n.d.) Markup Validation Service. Available at: https://validator.w3.org/ (Accessed: 7 December 2026).</li>
+<li>W3C (n.d.) CSS Validation Service. Available at: https://jigsaw.w3.org/css-validator/ (Accessed: 7 December 2026).</li>
+<li>WebAIM (n.d.) Contrast Checker. Available at: https://webaim.org/resources/contrastchecker/ (Accessed: 7 December 2026).</li>
+</ul>
+</section>
+</main>
+<footer>
+<p>&copy; 2026 Aadarsha Majhi. CSY1063 Web Development.</p>
+</footer>
+</body>
+</html>

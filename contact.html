@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact - Aadarsha Majhi</title>
+<meta name="description" content="Contact details and a message form.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="brand" href="index.html">Aadarsha Majhi</a>
+<nav aria-label="Main menu">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="project.html">Projects</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html" aria-current="page">Contact</a></li>
+<li><a href="sitereport.html">Site Report</a></li>
+</ul>
+</nav>
+</header>
+<main id="main">
+<h1>Contact me</h1>
+<section>
+<h2>My details</h2>
+<ul>
+<li>Email: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></li>
+<li>GitHub: <a href="https://github.com/YOUR_USERNAME">github.com/YOUR_USERNAME</a></li>
+</ul>
+</section>
+<section>
+<h2>Send a message</h2>
+<p>When you press Send, your email program opens with the message ready to send.</p>
+<form action="mailto:YOUR_EMAIL@example.com" method="post" enctype="text/plain">
+<label for="name">Your name</label>
+<input type="text" id="name" name="name" required autocomplete="name">
+<label for="email">Your email</label>
+<input type="email" id="email" name="email" required autocomplete="email">
+<label for="subject">Subject</label>
+<input type="text" id="subject" name="subject" required>
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="6" required></textarea>
+<button class="btn" type="submit">Send</button>
+</form>
+</section>
+</main>
+<footer>
+<p>&copy; 2026 Aadarsha Majhi. CSY1063 Web Development.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog - Aadarsha Majhi</title>
+<meta name="description" content="A short blog about making a website work on every screen.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="brand" href="index.html">Aadarsha Majhi</a>
+<nav aria-label="Main menu">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="project.html">Projects</a></li>
+<li><a href="blog.html" aria-current="page">Blog</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="sitereport.html">Site Report</a></li>
+</ul>
+</nav>
+</header>
+<main id="main">
+<article class="post">
+<h1>Making a Website Work on Every Screen</h1>
+<p><time datetime="2026-12-07">7 December 2026</time></p>
+<figure class="right"><img src="images/blog1.svg" width="400" height="300" alt="Laptop showing lines of code"><figcaption>Writing the first version of a page.</figcaption></figure>
+<p>Most people meet a website on a phone before they ever see it on a laptop. When I started this module I built a wide page first, and it fell apart on a small screen. That taught me that a page has to adapt to whoever is looking at it.</p>
+<h2>What responsive means</h2>
+<p>A responsive page changes its layout to fit the screen. It does not need a separate mobile site. It needs flexible containers, images that never grow wider than their box, and a few rules that apply only on certain widths.</p>
+<figure class="left"><img src="images/blog2.svg" width="400" height="300" alt="A phone, a tablet and a desktop screen side by side"><figcaption>One page, three screen sizes.</figcaption></figure>
+<h2>How I did it on this site</h2>
+<p>The menu is a flexbox list that wraps onto a second line when it runs out of room. The home page cards share the row equally and drop down one by one on narrow screens. The project gallery is a four column grid on a desktop, two columns on a tablet and one column on a phone. The blog images float beside the text on a desktop and sit above it on a phone.</p>
+<figure class="right"><img src="images/blog3.svg" width="400" height="300" alt="Diagram of a grid changing from four columns to two and then one"><figcaption>The gallery grid at three widths.</figcaption></figure>
+<h2>Three things I learned</h2>
+<ul>
+<li>Use relative sizes such as percentages instead of fixed pixel widths.</li>
+<li>Resize the browser window while building, not only at the end.</li>
+<li>Make buttons and links big enough to tap with a thumb.</li>
+</ul>
+<p>Making the site work on every screen took patience, but it made my code simpler and my pages easier to use. I will check small screens first in every project from now on.</p>
+</article>
+</main>
+<footer>
+<p>&copy; 2026 Aadarsha Majhi. CSY1063 Web Development.</p>
+</footer>
+</body>
+</html>

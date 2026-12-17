@@ -9,3 +9,5 @@ A five-page responsive portfolio built with HTML and CSS.
 - `sitereport.html` site report, validation screenshots and video
 
 Open `index.html` in a browser to run it. No installation is needed.
+
+How to run: open index.html in any web browser. No installation is needed.

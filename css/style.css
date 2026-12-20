@@ -78,3 +78,7 @@ header{flex-direction:column;align-items:flex-start}
 
 /* Print: hide the menu and use the full page width */
 @media print{header nav,.skip{display:none}body{background:#fff}main{max-width:none}}
+
+/* Small polish */
+html{scroll-behavior:smooth}
+::selection{background:var(--accent);color:#fff}
